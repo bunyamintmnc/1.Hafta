@@ -1,0 +1,4 @@
+h=16
+while h>0.01:
+    print(h)
+    h=h/2
